@@ -1,0 +1,32 @@
+# Secrets / runtime
+client_secrets.json
+token.json
+token_*.json
+*.oauth2.json
+.youtube_bulk_uploader/
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.python-version
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
